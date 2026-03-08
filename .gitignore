@@ -1,0 +1,13 @@
+# Asian Food Bowl Website
+# Node / npm (in case Vercel build tools create these)
+node_modules/
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
